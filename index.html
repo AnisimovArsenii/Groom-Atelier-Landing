@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Groom Atelier - салон груминга для собак и кошек в Москве."
+    />
+    <title>Groom Atelier - салон груминга</title>
+    <link rel="preload" as="image" href="assets/hero-grooming.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-animate>
+      <a class="logo" href="#top" aria-label="Groom Atelier">
+        <span>Groom Atelier</span>
+        <small>салон груминга</small>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a>
+        <a href="#services">Услуги</a>
+        <a href="#price">Прайс</a>
+        <a href="#masters">Мастера</a>
+        <a href="#loyalty">Акции</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-contact">
+        <a class="phone-link" href="tel:+74951203355" aria-label="Позвонить в Groom Atelier">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.2 19.2 0 0 1-5.9-5.9A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7A2 2 0 0 1 22 16.9Z" />
+          </svg>
+          <span>+7 (495) 120-33-55</span>
+        </a>
+        <small>Ежедневно 10:00 - 21:00</small>
+      </div>
+
+      <a class="header-button" href="#booking">Онлайн-запись</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="about" aria-label="Groom Atelier">
+        <div class="hero-bg" role="img" aria-label="Грумер ухаживает за белым пуделем"></div>
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <h1>
+              <span>Красота в деталях.</span>
+              <em>Забота с любовью.</em>
+            </h1>
+            <p>
+              Профессиональный груминг для собак и кошек в атмосфере уюта и заботы.
+              Подчеркнем природную красоту вашего питомца.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#booking">Записаться онлайн</a>
+              <a class="button button-outline" href="#services">Смотреть услуги</a>
+            </div>
+          </div>
+
+          <ul class="hero-features" aria-label="Преимущества">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 21h10M7 21V8m10 13V8M8 8h8m-6 0V4a2 2 0 0 1 4 0v4M5 11h14M5 15h14" />
+              </svg>
+              <span>Премиум-косметика</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2 9.9 6.4 5 7.1l3.5 3.4-.8 4.8L12 13l4.3 2.3-.8-4.8L19 7.1l-4.9-.7L12 2Z" />
+                <path d="M6 18h12M8 22h8" />
+              </svg>
+              <span>Опытные мастера</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 11a4 4 0 1 0-8 0v4h8v-4Z" />
+                <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M18 8h3M3 8h3M19 4l-2 2M5 4l2 2" />
+              </svg>
+              <span>Индивидуальный подход</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8.5 11.5c-1.8 0-3.2 1.4-3.2 3.1 0 2.8 3.3 4.7 6.7 6.4 3.4-1.7 6.7-3.6 6.7-6.4 0-1.7-1.4-3.1-3.2-3.1-1.4 0-2.7.8-3.5 2-.8-1.2-2.1-2-3.5-2Z" />
+                <path d="M7.5 7.5a1.8 1.8 0 1 1-3.6 0 1.8 1.8 0 0 1 3.6 0ZM13.8 4.5a1.8 1.8 0 1 1-3.6 0 1.8 1.8 0 0 1 3.6 0ZM20.1 7.5a1.8 1.8 0 1 1-3.6 0 1.8 1.8 0 0 1 3.6 0Z" />
+              </svg>
+              <span>Комфорт и безопасность</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <h2 class="section-title">Услуги по породам</h2>
+          <div class="breed-grid reveal-group">
+            <article class="image-card reveal">
+              <img src="assets/breed-poodle.png" alt="Пудель" />
+              <div>
+                <h3>Пудель</h3>
+                <p>Комплексный уход с учетом особенностей породы</p>
+                <strong>от 3 500 ₽</strong>
+              </div>
+            </article>
+            <article class="image-card reveal">
+              <img src="assets/breed-bichon.png" alt="Бишон" />
+              <div>
+                <h3>Бишон</h3>
+                <p>Деликатный уход, стрижка по стандарту породы</p>
+                <strong>от 3 200 ₽</strong>
+              </div>
+            </article>
+            <article class="image-card reveal">
+              <img src="assets/breed-spitz.png" alt="Шпиц" />
+              <div>
+                <h3>Шпиц</h3>
+                <p>Объемный уход и вычесывание подшерстка</p>
+                <strong>от 2 800 ₽</strong>
+              </div>
+            </article>
+            <article class="image-card reveal">
+              <img src="assets/breed-york.png" alt="Йорк" />
+              <div>
+                <h3>Йорк</h3>
+                <p>Гигиена и модельная стрижка для йорков</p>
+                <strong>от 2 600 ₽</strong>
+              </div>
+            </article>
+            <article class="image-card reveal">
+              <img src="assets/breed-cocker.png" alt="Кокер-спаниель" />
+              <div>
+                <h3>Кокер-спаниель</h3>
+                <p>Профессиональный уход и тримминг</p>
+                <strong>от 3 200 ₽</strong>
+              </div>
+            </article>
+            <article class="image-card reveal">
+              <img src="assets/breed-cat.png" alt="Кошка" />
+              <div>
+                <h3>Кошки</h3>
+                <p>Безопасный уход и снятие колтунов</p>
+                <strong>от 2 800 ₽</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-compact" id="price">
+        <div class="container">
+          <h2 class="section-title">Прайс-лист</h2>
+          <div class="price-grid reveal-group">
+            <article class="price-card reveal">
+              <h3>Полный комплекс</h3>
+              <ul>
+                <li>Купание</li>
+                <li>Сушка</li>
+                <li>Стрижка / тримминг</li>
+                <li>Чистка ушей</li>
+                <li>Подрезка когтей</li>
+                <li>Парфюм</li>
+              </ul>
+              <strong>от 3 500 ₽</strong>
+            </article>
+            <article class="price-card reveal">
+              <h3>Модельная стрижка</h3>
+              <ul>
+                <li>Индивидуальная стрижка</li>
+                <li>Подчеркивание особенностей породы</li>
+                <li>Премиум-косметика</li>
+                <li>Укладка и финиш</li>
+              </ul>
+              <strong>от 4 500 ₽</strong>
+            </article>
+            <article class="price-card reveal">
+              <h3>Экспресс-уход</h3>
+              <ul>
+                <li>Купание</li>
+                <li>Сушка</li>
+                <li>Чистка ушей</li>
+                <li>Подрезка когтей</li>
+              </ul>
+              <strong>от 2 000 ₽</strong>
+            </article>
+            <article class="price-card reveal">
+              <h3>Тримминг</h3>
+              <ul>
+                <li>Ручной тримминг</li>
+                <li>Выщипывание отмершей шерсти</li>
+                <li>Подготовка шерсти</li>
+                <li>Финишный уход</li>
+              </ul>
+              <strong>от 3 500 ₽</strong>
+            </article>
+            <article class="price-card reveal">
+              <h3>Уход для кошек</h3>
+              <ul>
+                <li>Купание</li>
+                <li>Сушка</li>
+                <li>Вычесывание</li>
+                <li>Снятие колтунов</li>
+                <li>Стрижка по желанию</li>
+              </ul>
+              <strong>от 2 800 ₽</strong>
+            </article>
+            <article class="price-card reveal">
+              <h3>Доп. услуги</h3>
+              <ul>
+                <li>Чистка зубов</li>
+                <li>Окрашивание шерсти</li>
+                <li>SPA-процедуры</li>
+                <li>Уход за лапами</li>
+                <li>Ароматерапия</li>
+              </ul>
+              <strong>от 500 ₽</strong>
+            </article>
+          </div>
+          <p class="price-note">
+            Точную стоимость уточняйте у администратора. Цена зависит от породы,
+            размера и состояния шерсти.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-compact">
+        <div class="container">
+          <h2 class="section-title">До и после</h2>
+          <div class="before-grid reveal-group">
+            <article class="before-card reveal">
+              <img src="assets/before-after-poodle.png" alt="Пудель до и после груминга" />
+              <span class="tag tag-before">До</span>
+              <span class="tag tag-after">После</span>
+              <button class="split-handle" aria-label="Сравнение до и после"></button>
+              <p>Пудель</p>
+            </article>
+            <article class="before-card reveal">
+              <img src="assets/before-after-york.png" alt="Йорк до и после груминга" />
+              <span class="tag tag-before">До</span>
+              <span class="tag tag-after">После</span>
+              <button class="split-handle" aria-label="Сравнение до и после"></button>
+              <p>Йорк</p>
+            </article>
+            <article class="before-card reveal">
+              <img src="assets/before-after-bichon.png" alt="Бишон до и после груминга" />
+              <span class="tag tag-before">До</span>
+              <span class="tag tag-after">После</span>
+              <button class="split-handle" aria-label="Сравнение до и после"></button>
+              <p>Бишон</p>
+            </article>
+          </div>
+          <div class="center-action">
+            <a class="button button-outline slim" href="#services">Смотреть больше примеров</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section masters-booking" id="masters">
+        <div class="container dual-layout">
+          <div class="masters-block">
+            <h2 class="section-title left-title">Мастера салона</h2>
+            <div class="masters-grid reveal-group">
+              <article class="master-card reveal">
+                <img src="assets/master-ekaterina.png" alt="Екатерина, топ-грумер" />
+                <div>
+                  <h3>Екатерина</h3>
+                  <strong>Топ-грумер</strong>
+                  <p>Опыт работы более 8 лет. Специализация: пудели, бишоны, модельный стайлинг.</p>
+                  <a href="#booking">Подробнее</a>
+                </div>
+              </article>
+              <article class="master-card reveal">
+                <img src="assets/master-anastasia.png" alt="Анастасия, грумер" />
+                <div>
+                  <h3>Анастасия</h3>
+                  <strong>Грумер</strong>
+                  <p>Опыт работы более 6 лет. Специализация: шпицы, йорки, кошки.</p>
+                  <a href="#booking">Подробнее</a>
+                </div>
+              </article>
+              <article class="master-card reveal">
+                <img src="assets/master-maria.png" alt="Мария, грумер" />
+                <div>
+                  <h3>Мария</h3>
+                  <strong>Грумер</strong>
+                  <p>Опыт работы более 5 лет. Специализация: тримминг, стрижки сложных пород.</p>
+                  <a href="#booking">Подробнее</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <aside class="booking-panel reveal" id="booking" aria-label="Онлайн-запись">
+            <h2 class="section-title left-title">Онлайн-запись</h2>
+            <div class="booking-grid">
+              <div class="calendar">
+                <div class="calendar-head">
+                  <button type="button" aria-label="Предыдущий месяц">‹</button>
+                  <strong>Июнь 2024</strong>
+                  <button type="button" aria-label="Следующий месяц">›</button>
+                </div>
+                <div class="weekdays" aria-hidden="true">
+                  <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+                </div>
+                <div class="days">
+                  <button type="button" class="muted">27</button>
+                  <button type="button" class="muted">28</button>
+                  <button type="button" class="muted">29</button>
+                  <button type="button" class="muted">30</button>
+                  <button type="button" class="muted">31</button>
+                  <button type="button">1</button>
+                  <button type="button">2</button>
+                  <button type="button">3</button>
+                  <button type="button">4</button>
+                  <button type="button">5</button>
+                  <button type="button">6</button>
+                  <button type="button">7</button>
+                  <button type="button">8</button>
+                  <button type="button">9</button>
+                  <button type="button">10</button>
+                  <button type="button">11</button>
+                  <button type="button">12</button>
+                  <button type="button">13</button>
+                  <button type="button" class="selected">14</button>
+                  <button type="button">15</button>
+                  <button type="button">16</button>
+                  <button type="button">17</button>
+                  <button type="button">18</button>
+                  <button type="button">19</button>
+                  <button type="button">20</button>
+                  <button type="button">21</button>
+                  <button type="button">22</button>
+                  <button type="button">23</button>
+                  <button type="button">24</button>
+                  <button type="button">25</button>
+                  <button type="button">26</button>
+                  <button type="button">27</button>
+                  <button type="button">28</button>
+                  <button type="button">29</button>
+                  <button type="button">30</button>
+                </div>
+              </div>
+
+              <form class="booking-form" aria-label="Форма онлайн-записи">
+                <label>
+                  <span>Заполните форму</span>
+                  <input type="text" placeholder="Ваше имя" />
+                </label>
+                <input type="tel" placeholder="Телефон" />
+                <select aria-label="Выберите услугу">
+                  <option>Выберите услугу</option>
+                  <option>Полный комплекс</option>
+                  <option>Модельная стрижка</option>
+                  <option>Экспресс-уход</option>
+                </select>
+                <select aria-label="Порода и имя питомца">
+                  <option>Порода и имя питомца</option>
+                  <option>Пудель</option>
+                  <option>Бишон</option>
+                  <option>Шпиц</option>
+                  <option>Кошка</option>
+                </select>
+                <button type="button" class="button button-primary">Записаться</button>
+                <small>Мы свяжемся с вами для подтверждения записи.</small>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="loyalty-band" id="loyalty">
+        <div class="container loyalty-content reveal">
+          <h2 class="section-title">Программа лояльности</h2>
+          <div class="loyalty-row">
+            <article>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 13a8 8 0 0 1 15.4-3M20 5v4h-4" />
+                <path d="M20 11a8 8 0 0 1-15.4 3M4 19v-4h4" />
+                <path d="M12 8v8M8 12h8" />
+              </svg>
+              <div>
+                <h3>Бонусы</h3>
+                <p>Копите бонусы и оплачивайте до 30% стоимости услуг.</p>
+              </div>
+            </article>
+            <article>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 3h10l3 5-8 13L4 8l3-5Z" />
+                <path d="m9 11 2 2 4-5" />
+              </svg>
+              <div>
+                <h3>Абонементы</h3>
+                <p>Выгодные абонементы на комплексный уход для вашего питомца.</p>
+              </div>
+            </article>
+            <article>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 12v9H4v-9M2 7h20v5H2Z" />
+                <path d="M12 7v14M12 7H7.5A2.5 2.5 0 1 1 10 4.5C10 6 12 7 12 7Zm0 0h4.5A2.5 2.5 0 1 0 14 4.5C14 6 12 7 12 7Z" />
+              </svg>
+              <div>
+                <h3>Скидка в день рождения</h3>
+                <p>Дарим скидку 15% в день рождения питомца и 3 дня до и после.</p>
+              </div>
+            </article>
+            <article>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 8a4 4 0 1 0-8 0v2a4 4 0 0 0 8 0V8Z" />
+                <path d="M3 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2M19 8h3M20.5 6.5v3" />
+              </svg>
+              <div>
+                <h3>Приведи друга</h3>
+                <p>Приведите друга и получите бонусы на следующий визит.</p>
+              </div>
+            </article>
+          </div>
+          <img src="assets/loyalty-card-spitz.png" alt="Подарочная карта Groom Atelier" />
+        </div>
+      </section>
+
+      <section class="section additional-care">
+        <div class="container">
+          <h2 class="section-title">Дополнительный уход</h2>
+          <div class="care-grid reveal-group">
+            <article class="image-card small-card reveal">
+              <img src="assets/care-spa.png" alt="SPA-процедуры для собаки" />
+              <div>
+                <h3>SPA-процедуры</h3>
+                <p>Расслабляющие ванны и уход для кожи и шерсти.</p>
+              </div>
+            </article>
+            <article class="image-card small-card reveal">
+              <img src="assets/care-restoration.png" alt="Косметика для восстановления шерсти" />
+              <div>
+                <h3>Восстановление шерсти</h3>
+                <p>Питательные маски и комплексный уход.</p>
+              </div>
+            </article>
+            <article class="image-card small-card reveal">
+              <img src="assets/care-paws.png" alt="Уход за лапами" />
+              <div>
+                <h3>Уход за лапами</h3>
+                <p>Чистка подушечек, увлажнение и защита.</p>
+              </div>
+            </article>
+            <article class="image-card small-card reveal">
+              <img src="assets/care-teeth-ears.png" alt="Чистка зубов и ушей" />
+              <div>
+                <h3>Зубы и уши</h3>
+                <p>Профессиональная чистка зубов и уход за ушами.</p>
+              </div>
+            </article>
+            <article class="image-card small-card reveal">
+              <img src="assets/care-cosmetics.png" alt="Премиум-косметика" />
+              <div>
+                <h3>Премиум-косметика</h3>
+                <p>Используем только профессиональные средства.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="container footer-grid">
+        <section>
+          <h2>Контакты</h2>
+          <ul>
+            <li>Москва, ул. Петровка, 17, стр. 1</li>
+            <li><a href="tel:+74951203355">+7 (495) 120-33-55</a></li>
+            <li><a href="mailto:info@groom-atelier.ru">info@groom-atelier.ru</a></li>
+            <li><a href="https://instagram.com/groom_atelier_msk">@groom_atelier_msk</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Режим работы</h2>
+          <p>Ежедневно<br />10:00 - 21:00<br />Без выходных</p>
+        </section>
+        <section>
+          <h2>Как нас найти</h2>
+          <img class="footer-map" src="assets/map.png" alt="Карта проезда к Groom Atelier" />
+        </section>
+        <section class="footer-brand">
+          <a class="logo" href="#top" aria-label="Groom Atelier">
+            <span>Groom Atelier</span>
+            <small>салон груминга</small>
+          </a>
+          <p>Мы создаем красоту и заботимся о здоровье ваших питомцев.</p>
+          <a class="whatsapp-button" href="https://wa.me/74951203355">Написать в WhatsApp</a>
+        </section>
+      </div>
+      <p class="copyright">© Groom Atelier, 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
